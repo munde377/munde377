@@ -34,7 +34,7 @@ Aspiring Data Scientist | Machine Learning Engineer | Python Developer
 
 Aspiring **Data Scientist** with hands-on experience in **Python, SQL, Machine Learning, Deep Learning, and Generative AI**. Passionate about transforming data into meaningful insights by building predictive models and AI-driven solutions for real-world business problems.
 
-- 🎓 Bachelor of Computer Science (2025)
+- 🎓 Bachelor of Computer Science (2026)
 - 🏫 Dr. Babasaheb Ambedkar Marathwada University
 - 📍 Pune, Maharashtra, India
 - 🌱 Currently exploring Deep Learning, LLMs & RAG
